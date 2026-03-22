@@ -5,7 +5,7 @@ Experiments and prototypes for the RAG (Retrieval-Augmented Generation) project.
 ## Project Overview
 
 This project implements a RAG system that:
-- Loads documents from a local corpus (JSON files from open_ragbench dataset)
+- Loads documents from a local corpus (JSON files from [open_ragbench dataset](https://huggingface.co/datasets/vectara/open_ragbench))
 - Chunks documents into smaller pieces
 - Generates embeddings using sentence-transformers
 - Builds and manages FAISS vector indices for fast similarity search
